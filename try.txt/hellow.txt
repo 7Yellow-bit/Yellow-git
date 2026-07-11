@@ -1,0 +1,2 @@
+Git，你好！
+今天学习 Git 的基本工作流程：status → add → commit → push
